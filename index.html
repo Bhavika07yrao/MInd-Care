@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>MindCare – Mental Health Support Assistant</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+<h1>🌿 MindCare</h1>
+<p class="subtitle">A Supportive Mental Health Companion</p>
+
+<div class="card" id="roleSection">
+<h2>Select Your Role</h2>
+<button onclick="setRole('patient')">🧑‍🤝‍🧑 I am a Patient</button>
+<button onclick="setRole('doctor')">👩‍⚕️ I am a Doctor</button>
+<button onclick="setRole('store')">🏥 I am a Medical Store</button>
+</div>
+
+<div class="card hidden" id="chatSection">
+<h2 id="roleTitle"></h2>
+<p class="disclaimer">
+This chatbot provides emotional support and guidance.
+It does NOT replace professional medical advice.
+If you are in immediate danger, please contact emergency services.
+</p>
+
+<div id="chatBox" class="chatBox"></div>
+
+<input type="text" id="userInput" placeholder="Type your message here...">
+<button onclick="sendMessage()">Send</button>
+</div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
